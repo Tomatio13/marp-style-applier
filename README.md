@@ -8,7 +8,7 @@
 Marp スライドデッキにプレゼンテーションデザインスタイルを選択して適用する際に使用するスキルです。
 
 ## 収録スタイル
-以下の7つのスタイルが収録されています。
+以下の10のスタイルが収録されています。
 Marp Style Applier では、ユーザが要望するスタイルを選択し、Marpファイルに適用するようにLLMに指示します。
 
 | スタイル | コンセプト | サンプル | プレビュー |
@@ -20,6 +20,10 @@ Marp Style Applier では、ユーザが要望するスタイルを選択し、M
 | Stone Glass | ストーン＆グラス / 重厚 | `sample/sample-stone-glass.md` | `assets/stone-glass.png` |
 | Oneline Adult Chic | ワンライン / 大人シック | `sample/sample-oneline_adult_chic.md` | `assets/oneline-adult-chic.png` |
 | Sculpture Pop | 彫刻ポップ / ヴェイパーウェイヴ | `sample/sample-sculpture-pop.md` | `assets/sculpture-pop.png` |
+| Neo Brutalism | ネオ・ブルータリズム / デジタル・ブルータリティ | `sample/sample-neo-brutalism.md` | `assets/neo-brutalism.png` |
+| Y2K | Y2K / 2000s / ノスタルジック・フューチャー | `sample/sample-y2k.md` | `assets/y2k.png` |
+| Paper Collage | ペーパー / コラージュ / アナログ・ハンドメイド | `sample/sample-paper-collage.md` | `assets/paper-collage.png` |
+
 
 ## インストール
 GitHubからCloneした後、利用するコーディングエージェント(Claude, Codex, Cursorなど)のSkillsディレクトリにコピーしてください。
@@ -52,7 +56,11 @@ $marp-style-applier @sample.mdに対して、ミニマルスタイルを適用�
 | Minimal                | <img src="assets/minimal.png" width=200>             | Sports Active          | <img src="assets/sports-active.png" width=200>       |
 | Pop                    | <img src="assets/pop.png" width=200>                 | Stone Glass            | <img src="assets/stone-glass.png" width=200>         |
 | Editorial              | <img src="assets/editorial.png" width=200>           | Oneline Adult Chic     | <img src="assets/oneline-adult-chic.png" width=200>  |
-| Sculpture Pop          | <img src="assets/sculpture-pop.png" width=200>       |                        |                                                      |
+| Sculpture Pop          | <img src="assets/sculpture-pop.png" width=200>       | Neo Brutalism         | <img src="assets/neo-brutalism.png" width=200>        |
+| Y2K                    | <img src="assets/y2k.png" width=200>                 | Paper Collage         | <img src="assets/paper-collage.png" width=200>       |
+
+## デザインスタイル対応表
+各デザインガイドとトレンドスタイルの対応関係は `design_style_mapping.md` を参照してください。
 
 ## ライセンス
 MITライセンス
